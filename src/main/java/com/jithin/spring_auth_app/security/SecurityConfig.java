@@ -39,7 +39,7 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         // Allow only your frontend domain
-        configuration.setAllowedOrigins(List.of("https://react-auth-7yz0u78hp-jithin-k-js-projects.vercel.app" , "http://localhost:5173"));
+        configuration.setAllowedOrigins(List.of("https://react-auth-q0lzgk4gz-jithin-k-js-projects.vercel.app/" , "http://localhost:5173"));
 
         configuration.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
         configuration.setAllowedHeaders(List.of("Authorization", "Content-Type"));
